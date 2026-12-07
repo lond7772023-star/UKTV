@@ -1,0 +1,214 @@
+#EXTM3U x-tvg-url="https://epg.lat/files/uk.xml.gz" url-tvg="https://epg.lat/files/uk.xml.gz"
+#PLAYLIST:UKmy-playlist
+# Built with the CODECS.COM Playlist Builder
+
+#EXTINF:-1 tvg-name="Power Dance (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtcyihZBLVwDigUAj85r76yDlEIRtnAFMi3F71EosjLA&s=10" group-title="Music",Power Dance (1080p)
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Power Love (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHVg6vIgfQCZQsuSGvr0yafaEVfaWhfd-pWH6_KKb5Bw&s=10" group-title="Music",Power Love (1080p)
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TRT WORLD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-world-tr.png" group-title="News",TRT WORLD
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="TRT World HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="News",TRT World HD
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="BBC News (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-HlcCZGhG4wdCNIBpb0yF_plfcoHNOLze1PXOXSTGA&s=10" group-title="News",BBC News (720p)
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC News (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-HlcCZGhG4wdCNIBpb0yF_plfcoHNOLze1PXOXSTGA&s=10" group-title="News",BBC News (720p)
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC News Europe" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-HlcCZGhG4wdCNIBpb0yF_plfcoHNOLze1PXOXSTGA&s=10" group-title="News",BBC News Europe
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC News HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-HlcCZGhG4wdCNIBpb0yF_plfcoHNOLze1PXOXSTGA&s=10" group-title="News",BBC News HD (720p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One East Yorkshire (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One East Yorkshire (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_yorkshire/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One London (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One London (540p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/mobile_wifi_main_sd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One London (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One London (720p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One London (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="BBC-İTV-talkSPORT",BBC One London (720p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One Scotland (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One Scotland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-name="BBC One Scotland HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One Scotland HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One South (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One South (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One South East (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One South East (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One Wales (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One Wales (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One West (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One West (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One Yorks (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC One Yorks (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Scotland (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="UK Freeview",BBC Scotland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC One Ⓖ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNw9JEI0yNCMixCxSJkBMTNG2ivG92AE-J5m-6GMH0fw&s" group-title="BBC-İTV-talkSPORT",BBC One Ⓖ
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8
+
+#EXTINF:-1 tvg-name="BBC Three (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpv0aoshnjeVyvdL7fAaRtpKOTx5cqKbB1149CW6aFQ&s=10" group-title="UK Freeview",BBC Three (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/t=3840/v=pv10/b=1604032/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Three Ⓖ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpv0aoshnjeVyvdL7fAaRtpKOTx5cqKbB1149CW6aFQ&s=10" group-title="BBC-İTV-talkSPORT",BBC Three Ⓖ
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.m3u8
+
+#EXTINF:-1 tvg-name="BBC Three HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpv0aoshnjeVyvdL7fAaRtpKOTx5cqKbB1149CW6aFQ&s=10" group-title="UK Freeview",BBC Three HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Three HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpv0aoshnjeVyvdL7fAaRtpKOTx5cqKbB1149CW6aFQ&s=10" group-title="BBC-İTV-talkSPORT",BBC Three HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two Northen Ireland (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two Northen Ireland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two Northern Ireland (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two Northern Ireland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-name="BBC Two Northern Ireland HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two Northern Ireland HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two Northern Ireland HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two Northern Ireland HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two Ⓖ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="BBC-İTV-talkSPORT",BBC Two Ⓖ
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.m3u8
+
+#EXTINF:-1 tvg-name="BBC Two HD (540p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two HD (540p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/mobile_wifi_main_sd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="UK Freeview",BBC Two HD (720p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Two HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3AACXyIU_XIk_mJMGOqRPwGhLs0Xk-Ft8RprqGx71A&s" group-title="BBC-İTV-talkSPORT",BBC Two HD (720p) [Geo-blocked]
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Four HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSah5xhsYix2QYx0eP2PhnyPSDL65ZpUTUmS_p150sCNg&s=10" group-title="UK Freeview",BBC Four HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="BBC Four HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSah5xhsYix2QYx0eP2PhnyPSDL65ZpUTUmS_p150sCNg&s=10" group-title="BBC-İTV-talkSPORT",BBC Four HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="CBBC Ⓖ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKdrl9keo-A9_L9aV0-S-9hD9IxQjGxqrN-yq94t3kw&s=10" group-title="Kids",CBBC Ⓖ
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-name="CBBC HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKdrl9keo-A9_L9aV0-S-9hD9IxQjGxqrN-yq94t3kw&s=10" group-title="Kids",CBBC HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/mobile_wifi_main_hd_abr_v2.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="CBBC HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKdrl9keo-A9_L9aV0-S-9hD9IxQjGxqrN-yq94t3kw&s=10" group-title="Kids",CBBC HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="CBeebies Ⓖ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv95fDHhAghxqothkEgVZNjTgDveEaiKkosUCVWYibUA&s=10" group-title="Kids",CBeebies Ⓖ
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-name="CBeebies HD (720p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv95fDHhAghxqothkEgVZNjTgDveEaiKkosUCVWYibUA&s=10" group-title="Kids",CBeebies HD (720p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Deal or No Deal (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhtD2EcljzWUCQ6Vo7AsssqdB3L8z4xSqlGcwY-vaIZw&s=10" group-title="Entertainment",Deal or No Deal (1080p)
+https://deal-or-no-deal-rakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="EUA" tvg-logo="https://cdn-images.dzcdn.net/images/cover/307e8aebf0f088ac35c9bba1a9ae1b79/0x1900-000000-80-0-0.jpg" group-title="Entertainment",EUA
+https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8?ads.plex_token=Tog8X6wK6iweuzGFsz6p&ads.plex_id=5ef11486d33ab9004048a1cd&ads.device_id=62274240-07e7-5d94-8dc8-ef68cf19e175&ads.dnt=0&ads.us_privacy=1---&checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="GB News (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRobQnWq0qkkSL-wpHLcRnQQsm0TWyZVOvgNpMMOtogNA&s=10" group-title="News",GB News (1080p)
+https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="GB News (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRobQnWq0qkkSL-wpHLcRnQQsm0TWyZVOvgNpMMOtogNA&s=10" group-title="News",GB News (1080p)
+https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Gems TV (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3TTvQOXlXJQYo58qJBugsVnwxp3Ab_IYqAnWElQ26Fw&s=10" group-title="Shopping",Gems TV (720p)
+https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="GREAT! movies (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT746zxy4oUyq-3PF4edh2VgkOTV2448XVCAHNv8p1K3A&s=10" group-title="Entertainment",GREAT! movies (1080p)
+https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="GREAT! romance (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfPwqnz20gdvXri2z2HtM_2gRuGOAmbgdy8KkngL_8&s=10" group-title="Entertainment",GREAT! romance (1080p)
+https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Haunt TV (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5-yfyxMSw3vh123-wzd9LUjIjHhBNNAYOgl_oG51pxQ&s=10" group-title="Entertainment",Haunt TV (1080p)
+https://bamcahaunttvrakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Hell's Kitchen (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToEZoxKmgusxrGnBgpK7vsYI19QJ5nOjpCwFGOMoQFyw&s" group-title="Entertainment",Hell's Kitchen (1080p)
+https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Hobby Maker (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwb_uW0JgPxzhvW8hDYg0II0sMMxL3FWaNtHL7E20X_Q&s=10" group-title="Shopping",Hobby Maker (720p)
+https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Horse & Country TV (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCMHlatxgusNAPJ7CmQfD9AYqeeB7wYEEJqjMoFCoqqQ&s=10" group-title="Entertainment",Horse & Country TV (1080p)
+https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Inside Crime (1080p) [Geo-blocked]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPyLzLOOsZ4dcqtqkS1qS5IBh10dKdooRjqU4e5Xhk0w&s" group-title="Entertainment",Inside Crime (1080p) [Geo-blocked]
+https://blaze-fast-inside-crime-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-inside-crime-amagi/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="STV (1080p) [Geo-blocked]" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV (1080p) [Geo-blocked]
+https://stvedi.akamaized.net/out/v1/4ee4f54816e340888cbd8b99b5b3562f/index.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="STV+1 (1080p) [Geo-blocked]" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV+1 (1080p) [Geo-blocked]
+https://stvwest.akamaized.net/out/v1/0a8c175eec414b0d8bf7ac8178ad7aae/index.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Love Pets (1080p)" tvg-logo="https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_White.png" group-title="Entertainment",Love Pets (1080p)
+https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakutenAA-blueskyent-lovepetsemea-rakuten/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Now 80s (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/NOW_80s_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Music",Now 80s (720p)
+https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="NOW Rock (480p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/89/NOW_Rock_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Music",NOW Rock (480p)
+https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Pop (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Pop_UK_TV_Logo_%282015%29.svg/1280px-Pop_UK_TV_Logo_%282015%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Kids",Pop (1080p)
+https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Qwest TV Jazz & Beyond (720p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Qwest_TV_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Music",Qwest TV Jazz & Beyond (720p) [Geo-blocked]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="talkSPORT (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="BBC-İTV-talkSPORT",talkSPORT (1080p)
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Tennis Channel (720p)" tvg-logo="https://cdn.mos.cms.futurecdn.net/nnbWtFDt8Y9wuHdR9AJxCF-1067-75.png" group-title="Sports",Tennis Channel (720p)
+https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Tiny Pop (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0a/Tiny_Pop_Alt_Logo_2004.svg/revision/latest/scale-to-width-down/1200?cb=20260201230527" group-title="Kids",Tiny Pop (1080p)
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Tiny Pop (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0a/Tiny_Pop_Alt_Logo_2004.svg/revision/latest/scale-to-width-down/1200?cb=20260201230527" group-title="Kids",Tiny Pop (1080p)
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="WildEarth (1080p)" tvg-logo="https://wildearth.tv/images/WE_LOGO_DARK.png" group-title="Nature",WildEarth (1080p)
+https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Zee One (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKj2FX-hdkJBacV6g4p65zgy8yUCJRmrLQjPj0WJQMaw&s=10" group-title="İndian Movies (English)",Zee One (720p)
+https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-name="Stream 1" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV
+https://stvwest.akamaized.net/out/v1/0a8c175eec414b0d8bf7ac8178ad7aae/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/ITV_%2B1_logo_2019.svg/960px-ITV_%2B1_logo_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&ut" group-title="BBC-İTV-talkSPORT",İTV+
+https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stvplusone-gla-subs.m3u8
+
+#EXTINF:-1 tvg-name="Stream 1" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV
+https://stvedi.akamaized.net/out/v1/4ee4f54816e340888cbd8b99b5b3562f/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 1" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV
+https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-edi-subs.m3u8
+
+#EXTINF:-1 tvg-name="Stream 1" tvg-logo="https://static.wikia.nocookie.net/citv/images/f/f9/ITV1_%282022%29.png/revision/latest/thumbnail/width/360/height/360?cb=20230928015332" group-title="BBC-İTV-talkSPORT",İTV1
+https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-gla-subs.m3u8
+
